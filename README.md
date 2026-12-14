@@ -1,5 +1,7 @@
 # CITIES — DMV paper V3.1: code, figures and tables
 
+**DOI:** https://doi.org/10.5281/zenodo.25173848
+
 **Anonymous repository:** https://anonymous.4open.science/r/CITIES-DMV
 
 **Author:** Shih-Che Peng (corresponding author)

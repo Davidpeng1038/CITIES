@@ -1,0 +1,10 @@
+numpy
+pandas>=2.2
+scipy
+scikit-learn>=1.4
+lightgbm>=4.0
+matplotlib>=3.8
+geopandas>=1.0
+pyarrow
+tabulate
+plotly-geo        # bundled US county shapefile (California counties)

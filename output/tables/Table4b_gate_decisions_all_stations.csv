@@ -1,0 +1,27 @@
+station,fail,probe_bias,post_bias,flags,gate,calibrated_mape,b6_bias_next10,b6_pass,missed_failure,sigma_w,rho_bar,k_eff
+Taipei,True,4.674,-23.6808,AOA,Calibrate,22.2303,-1.9541,True,False,0.9351,0.0017,28.6246
+Nangang,False,8.6891,6.4895,AOA,Calibrate,20.8408,44.414,False,False,0.2374,0.0019,28.4562
+Banqiao,True,-41.3526,-44.1493,AOA,Calibrate,25.3197,0.3444,True,False,0.1268,0.0052,26.0645
+Hsinchu,False,-37.3017,-41.5047,AOA,Calibrate,21.1811,-6.0468,True,False,0.104,0.0168,20.1662
+Miaoli,True,48.6831,11.9296,AOA,Calibrate,22.0507,-1.976,True,False,0.2388,0.3615,2.6122
+Taichung,False,16.2449,4.8301,—,Release + observe,,,,False,0.1291,0.0098,23.3834
+Tainan,False,2.8904,-8.3215,—,Release,,,,False,0.2078,0.0659,10.3083
+Zuoying,False,-2.6343,-12.7123,AOA,Calibrate,16.9167,13.14,True,False,0.2325,0.0,30.0
+Keelung,True,-26.5487,-33.4906,AOA,Calibrate,19.1201,1.7115,True,False,0.2054,0.0533,11.7905
+Yilan,False,25.5109,8.8552,AOA,Calibrate,18.3881,0.6702,True,False,0.1303,0.0589,11.0827
+Hualien,False,27.9106,18.1441,AOA,Calibrate,14.7645,5.447,True,False,0.6943,0.0118,22.3454
+Taitung,True,47.1726,35.322,AOA,Calibrate,17.3841,3.332,True,False,0.276,0.0473,12.6422
+Pingtung,True,45.7717,38.6479,AOA,Calibrate,15.9933,9.5323,True,False,0.4307,0.0047,26.4287
+Songshan,True,-21.5125,-25.0044,AOA,Calibrate,25.536,8.6625,True,False,0.2285,0.0014,28.8438
+Songzhu,False,-20.6313,-23.3028,—,Calibrate,17.2917,0.3076,True,False,0.1256,0.0298,16.0982
+Kaohsiung,False,-0.0205,-14.5788,AOA,Calibrate,19.2954,-1.7469,True,False,0.1677,0.0133,21.6318
+Gangshan,False,23.0516,12.4791,—,Calibrate,17.1821,0.4766,True,False,0.1243,0.0779,9.209
+Yingge,True,37.772,23.3967,—,Calibrate,10.9446,3.6975,True,False,0.7605,0.0282,16.5092
+Taoyuan,False,1.9361,-17.1929,—,Release,,,,False,0.3725,0.0087,23.9561
+Changhua,True,69.325,68.7824,AOA,Calibrate,29.6173,33.9592,False,False,0.5512,0.0026,27.9229
+Yunlin,True,69.4386,39.2513,AOA,Calibrate,17.3899,0.9431,True,False,0.3368,0.0702,9.8799
+Chiayi,True,36.814,16.1816,AOA,Calibrate,21.3156,5.3083,True,False,0.2653,0.0705,9.8531
+Fu Jen University,True,-42.4511,-45.7798,AOA,Calibrate,19.4493,4.0072,True,False,0.293,0.0193,19.2514
+Daan Forest Park,True,-45.322,-47.5634,AOA+range,Calibrate,24.3874,-7.9617,True,False,0.3079,0.0,30.0
+Wenxin Forest Park,False,-20.06,-24.8489,AOA,Calibrate,17.7497,15.7659,True,False,0.1706,0.0016,28.702
+Central Park,False,-1.8522,-5.275,AOA,Calibrate,20.0521,5.6737,True,False,0.1174,0.0242,17.6317

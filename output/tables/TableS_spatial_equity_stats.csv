@@ -1,0 +1,12 @@
+Statistic,Value,p-value / 2nd value
+Taiwan Moran's I of b_g (26 areas),0.2524,0.0173
+Taiwan Moran's I excl. metro-only (22 areas),0.1909,0.0475
+California Moran's I of b_g (30 counties),0.3285,0.0037
+"Taiwan Spearman ρ(b_g, log mean unit price)",-0.8434,0.0
+Taiwan slope of b_g on log2 mean unit price (PRB analogue),-0.2995,0.0001
+"Taiwan Spearman ρ(|b_g|, km to nearest other hub)",0.3634,0.068
+"California Spearman ρ(b_g, log mean value)",-0.9622,0.0
+California slope of b_g on log2 mean value,-0.2969,0.0
+"California mean b_g, coastal/Bay Area counties (n = 17)",-38.5677,
+"California mean b_g, inland counties (n = 13)",-12.0067,
+"Taiwan b_g of 3 lowest-priced areas: Changhua, Pingtung, Yunlin",54.3716,85.9937

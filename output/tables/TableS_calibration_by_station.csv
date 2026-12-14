@@ -1,0 +1,677 @@
+station,method,k,n_cal,mape,r2,bias,bias_v
+Taipei,Oracle level correction,-1,-1,24.2801,0.3334,9.1873,17.6709
+Taipei,Level shift,0,0,31.1049,-0.588,-23.6808,-14.9556
+Taipei,EB shrinkage,0,0,31.1049,-0.588,-23.6808,-14.9556
+Taipei,Weighted retraining (w = 10),0,0,31.1049,-0.588,-23.6808,-14.9556
+Taipei,F3 multiplicative correction,0,0,59.0386,-3.9174,-57.1316,-54.8576
+Taipei,Local mean,0,0,67.4885,-5.3261,-66.7413,-66.9858
+Taipei,Level shift,10,10,23.6663,0.199,-3.3658,5.2101
+Taipei,EB shrinkage,10,10,23.7652,0.1791,-4.2613,4.3211
+Taipei,Weighted retraining (w = 10),10,10,22.8498,0.2322,-4.75,3.938
+Taipei,F3 multiplicative correction,10,10,31.9725,-0.4746,-2.7984,2.3579
+Taipei,Local mean,10,10,27.5842,-0.105,1.1851,0.4411
+Taipei,Level shift,30,30,24.3308,0.0923,-7.626,0.9812
+Taipei,EB shrinkage,30,30,24.3853,0.0853,-7.869,0.7399
+Taipei,Weighted retraining (w = 10),30,30,22.2303,0.2719,-1.9842,-1.9541
+Taipei,F3 multiplicative correction,30,30,32.3358,-0.5508,-7.9622,-3.0799
+Taipei,Local mean,30,30,27.5792,-0.2644,-5.3243,-6.0204
+Taipei,Level shift,100,100,23.9288,0.1514,-5.4215,3.1694
+Taipei,EB shrinkage,100,100,23.9418,0.1493,-5.5053,3.0862
+Taipei,Weighted retraining (w = 10),100,100,20.9482,0.3269,-5.0747,-7.0049
+Taipei,F3 multiplicative correction,100,100,32.1792,-0.5246,-6.5421,-1.5844
+Taipei,Local mean,100,100,27.5374,-0.2461,-4.7038,-5.4045
+Taipei,Level shift,300,300,23.8697,0.161,-5.0299,3.5582
+Taipei,EB shrinkage,300,300,23.874,0.1603,-5.0585,3.5298
+Taipei,Weighted retraining (w = 10),300,300,20.1622,0.4001,-5.574,-10.1793
+Taipei,F3 multiplicative correction,300,300,31.9743,-0.4753,-2.869,2.2835
+Taipei,Local mean,300,300,27.4899,-0.1318,-0.1468,-0.881
+Nangang,Oracle level correction,-1,-1,23.3332,0.1501,6.7711,46.007
+Nangang,Level shift,0,0,23.298,0.15,6.4895,45.6483
+Nangang,EB shrinkage,0,0,23.298,0.15,6.4895,45.6483
+Nangang,Weighted retraining (w = 10),0,0,23.298,0.15,6.4895,45.6483
+Nangang,F3 multiplicative correction,0,0,51.6279,-4.1049,-48.0736,-31.7881
+Nangang,Local mean,0,0,60.4549,-5.9579,-58.2249,-46.7914
+Nangang,Level shift,10,10,23.9112,0.135,10.2331,50.4166
+Nangang,EB shrinkage,10,10,23.8755,0.1364,10.0635,50.2006
+Nangang,Weighted retraining (w = 10),10,10,23.45,0.1739,10.1359,52.5121
+Nangang,F3 multiplicative correction,10,10,33.4541,-1.0237,19.5791,57.0825
+Nangang,Local mean,10,10,25.6891,-0.2242,-2.7286,23.8937
+Nangang,Level shift,30,30,22.9879,0.1173,1.6639,39.5021
+Nangang,EB shrinkage,30,30,22.9882,0.1182,1.7391,39.5978
+Nangang,Weighted retraining (w = 10),30,30,20.8408,0.3023,3.58,44.414
+Nangang,F3 multiplicative correction,30,30,29.081,-0.5618,2.426,34.5496
+Nangang,Local mean,30,30,25.0914,-0.0763,2.8378,30.9836
+Nangang,Level shift,100,100,23.2274,0.0206,-3.3784,33.0797
+Nangang,EB shrinkage,100,100,23.2217,0.0218,-3.3318,33.1391
+Nangang,Weighted retraining (w = 10),100,100,19.6871,0.3119,0.5874,38.3387
+Nangang,F3 multiplicative correction,100,100,29.2788,-0.5919,-3.0275,27.3859
+Nangang,Local mean,100,100,25.0866,-0.0734,2.9823,31.1677
+Nangang,Level shift,300,300,23.1927,0.0279,-3.088,33.4496
+Nangang,EB shrinkage,300,300,23.191,0.0283,-3.0729,33.4688
+Nangang,Weighted retraining (w = 10),300,300,18.8366,0.3258,0.2627,36.6999
+Nangang,F3 multiplicative correction,300,300,29.2975,-0.5946,-3.2285,27.1217
+Nangang,Local mean,300,300,25.0809,-0.0692,3.208,31.4551
+Banqiao,Oracle level correction,-1,-1,28.1371,0.1545,12.7694,20.2321
+Banqiao,Level shift,0,0,50.2232,-2.9235,-44.1493,-36.1896
+Banqiao,EB shrinkage,0,0,50.2232,-2.9235,-44.1493,-36.1896
+Banqiao,Weighted retraining (w = 10),0,0,50.2232,-2.9235,-44.1493,-36.1896
+Banqiao,F3 multiplicative correction,0,0,42.1829,-1.8151,-31.1613,-24.4441
+Banqiao,Local mean,0,0,49.4645,-3.018,-41.9967,-42.5032
+Banqiao,Level shift,10,10,26.4551,0.0636,2.9857,10.5339
+Banqiao,EB shrinkage,10,10,26.3992,0.021,0.916,8.4822
+Banqiao,Weighted retraining (w = 10),10,10,27.7538,-0.2227,-5.569,-5.2397
+Banqiao,F3 multiplicative correction,10,10,31.5428,-0.4446,-3.3199,6.1139
+Banqiao,Local mean,10,10,29.1217,-0.1001,4.0985,3.1895
+Banqiao,Level shift,30,30,26.4049,0.0098,0.4262,7.9967
+Banqiao,EB shrinkage,30,30,26.4234,-0.0064,-0.2459,7.3304
+Banqiao,Weighted retraining (w = 10),30,30,25.3197,0.037,-3.2944,0.3444
+Banqiao,F3 multiplicative correction,30,30,31.4708,-0.3768,1.6663,11.5867
+Banqiao,Local mean,30,30,29.0878,-0.1441,2.0489,1.1579
+Banqiao,Level shift,100,100,26.6668,0.1045,5.5153,13.0414
+Banqiao,EB shrinkage,100,100,26.6411,0.1014,5.2883,12.8163
+Banqiao,Weighted retraining (w = 10),100,100,24.7883,0.1829,1.0049,11.2972
+Banqiao,F3 multiplicative correction,100,100,31.8912,-0.3625,6.4418,16.8282
+Banqiao,Local mean,100,100,29.6765,-0.027,9.0285,8.0765
+Banqiao,Level shift,300,300,26.4673,0.0675,3.1988,10.7451
+Banqiao,EB shrinkage,300,300,26.463,0.0662,3.1264,10.6733
+Banqiao,Weighted retraining (w = 10),300,300,23.6639,0.265,0.5959,3.2923
+Banqiao,F3 multiplicative correction,300,300,31.6041,-0.3643,3.8077,13.937
+Banqiao,Local mean,300,300,29.3255,-0.0575,6.5838,5.6532
+Hsinchu,Oracle level correction,-1,-1,20.3947,0.2596,7.3647,12.3335
+Hsinchu,Level shift,0,0,43.2422,-2.5275,-41.5047,-38.1476
+Hsinchu,EB shrinkage,0,0,43.2422,-2.5275,-41.5047,-38.1476
+Hsinchu,Weighted retraining (w = 10),0,0,43.2422,-2.5275,-41.5047,-38.1476
+Hsinchu,F3 multiplicative correction,0,0,30.1876,-0.9418,-21.5005,-20.307
+Hsinchu,Local mean,0,0,31.4667,-1.3143,-24.707,-22.2239
+Hsinchu,Level shift,10,10,19.6179,0.162,-1.7765,2.8909
+Hsinchu,EB shrinkage,10,10,19.907,0.1189,-3.6131,0.9937
+Hsinchu,Weighted retraining (w = 10),10,10,28.588,-0.7938,-22.04,-14.6163
+Hsinchu,F3 multiplicative correction,10,10,26.7084,-0.4223,12.7307,14.4446
+Hsinchu,Local mean,10,10,22.6703,-0.0516,2.2039,5.5745
+Hsinchu,Level shift,30,30,19.509,0.1877,-0.4827,4.2273
+Hsinchu,EB shrinkage,30,30,19.5533,0.1752,-1.135,3.5535
+Hsinchu,Weighted retraining (w = 10),30,30,21.1811,0.032,-11.0593,-6.0468
+Hsinchu,F3 multiplicative correction,30,30,25.3207,-0.3117,8.1153,9.759
+Hsinchu,Local mean,30,30,22.9399,-0.0205,4.6607,8.1123
+Hsinchu,Level shift,100,100,19.7712,0.1377,-2.8531,1.7788
+Hsinchu,EB shrinkage,100,100,19.8027,0.1332,-3.0395,1.5862
+Hsinchu,Weighted retraining (w = 10),100,100,17.997,0.2514,-7.8996,-2.3762
+Hsinchu,F3 multiplicative correction,100,100,24.7091,-0.2683,4.9323,6.5276
+Hsinchu,Local mean,100,100,22.6686,-0.1028,-0.534,2.7463
+Hsinchu,Level shift,300,300,19.7734,0.1374,-2.8667,1.7647
+Hsinchu,EB shrinkage,300,300,19.7838,0.1359,-2.929,1.7003
+Hsinchu,Weighted retraining (w = 10),300,300,17.6797,0.2749,-7.3797,-1.6429
+Hsinchu,F3 multiplicative correction,300,300,24.3944,-0.2524,2.2124,3.7664
+Hsinchu,Local mean,300,300,22.6538,-0.0951,-0.1729,3.1193
+Miaoli,Oracle level correction,-1,-1,13.9589,0.0904,2.9728,20.7027
+Miaoli,Level shift,0,0,16.6506,-0.1531,11.9296,30.9482
+Miaoli,EB shrinkage,0,0,16.6506,-0.1531,11.9296,30.9482
+Miaoli,Weighted retraining (w = 10),0,0,16.6506,-0.1531,11.9296,30.9482
+Miaoli,F3 multiplicative correction,0,0,23.0541,-1.274,18.5887,46.6741
+Miaoli,Local mean,0,0,32.6499,-2.4315,31.9673,50.9535
+Miaoli,Level shift,10,10,21.1138,-1.1251,-17.039,-2.1882
+Miaoli,EB shrinkage,10,10,20.2805,-0.9683,-15.7042,-0.6613
+Miaoli,Weighted retraining (w = 10),10,10,18.5603,-0.7011,-13.0242,4.3927
+Miaoli,F3 multiplicative correction,10,10,26.5695,-2.4037,-23.94,-5.9266
+Miaoli,Local mean,10,10,20.413,-1.0875,-15.2647,-3.0739
+Miaoli,Level shift,30,30,24.7246,-1.8796,-22.5037,-8.4392
+Miaoli,EB shrinkage,30,30,24.3422,-1.7961,-21.9581,-7.815
+Miaoli,Weighted retraining (w = 10),30,30,22.0507,-1.4522,-19.3246,-1.976
+Miaoli,F3 multiplicative correction,30,30,26.1928,-2.3251,-23.442,-5.3107
+Miaoli,Local mean,30,30,25.7943,-2.2077,-23.3056,-12.2716
+Miaoli,Level shift,100,100,25.3157,-2.0076,-23.3184,-9.371
+Miaoli,EB shrinkage,100,100,25.1914,-1.9806,-23.1489,-9.1772
+Miaoli,Weighted retraining (w = 10),100,100,23.7342,-1.8054,-21.8259,-4.3788
+Miaoli,F3 multiplicative correction,100,100,27.0194,-2.4982,-24.5257,-6.651
+Miaoli,Local mean,100,100,28.0243,-2.6765,-26.0311,-15.3892
+Miaoli,Level shift,300,300,19.0909,-0.7592,-13.7577,1.5652
+Miaoli,EB shrinkage,300,300,19.0664,-0.755,-13.7164,1.6124
+Miaoli,Weighted retraining (w = 10),300,300,22.8956,-1.6275,-20.7644,-4.1186
+Miaoli,F3 multiplicative correction,300,300,20.5919,-1.293,-15.6196,4.3643
+Miaoli,Local mean,300,300,29.7109,-3.0371,-27.9686,-17.6054
+Taichung,Oracle level correction,-1,-1,13.1908,0.5589,3.2277,29.0606
+Taichung,Level shift,0,0,13.4298,0.5546,4.8301,31.1658
+Taichung,EB shrinkage,0,0,13.4298,0.5546,4.8301,31.1658
+Taichung,Weighted retraining (w = 10),0,0,13.4298,0.5546,4.8301,31.1658
+Taichung,F3 multiplicative correction,0,0,29.0155,-1.0569,24.6881,47.3242
+Taichung,Local mean,0,0,21.2571,-0.0011,6.428,39.8174
+Taichung,Level shift,10,10,18.0043,0.1323,-12.8429,7.9483
+Taichung,EB shrinkage,10,10,17.5182,0.1756,-12.006,9.0478
+Taichung,Weighted retraining (w = 10),10,10,18.2027,0.0408,-12.7297,11.4274
+Taichung,F3 multiplicative correction,10,10,19.2323,-0.0738,-8.3295,8.3126
+Taichung,Local mean,10,10,23.1666,-0.6319,-12.3252,15.1808
+Taichung,Level shift,30,30,16.059,0.3012,-9.2629,12.6514
+Taichung,EB shrinkage,30,30,15.9463,0.3106,-9.0332,12.9532
+Taichung,Weighted retraining (w = 10),30,30,16.2228,0.1841,-9.4135,16.0202
+Taichung,F3 multiplicative correction,30,30,18.5786,-0.0016,-5.74,11.3722
+Taichung,Local mean,30,30,22.8071,-0.579,-11.4888,16.2796
+Taichung,Level shift,100,100,17.8447,0.1466,-12.5719,8.3043
+Taichung,EB shrinkage,100,100,17.7948,0.1511,-12.4858,8.4174
+Taichung,Weighted retraining (w = 10),100,100,16.2662,0.2418,-10.2438,11.7528
+Taichung,F3 multiplicative correction,100,100,19.4541,-0.0982,-9.0471,7.4647
+Taichung,Local mean,100,100,22.1489,-0.4824,-9.856,18.4247
+Taichung,Level shift,300,300,19.4997,-0.0047,-15.2453,4.7923
+Taichung,EB shrinkage,300,300,19.4776,-0.0027,-15.212,4.8359
+Taichung,Weighted retraining (w = 10),300,300,16.0827,0.2259,-9.9878,11.6876
+Taichung,F3 multiplicative correction,300,300,20.3065,-0.1921,-11.3978,4.6872
+Taichung,Local mean,300,300,21.8292,-0.4344,-8.9834,19.5711
+Tainan,Oracle level correction,-1,-1,13.7537,0.422,3.9899,13.0097
+Tainan,Level shift,0,0,13.5844,0.1625,-8.3215,0.0828
+Tainan,EB shrinkage,0,0,13.5844,0.1625,-8.3215,0.0828
+Tainan,Weighted retraining (w = 10),0,0,13.5844,0.1625,-8.3215,0.0828
+Tainan,F3 multiplicative correction,0,0,15.7014,0.3186,11.4684,20.323
+Tainan,Local mean,0,0,17.6402,-0.0572,0.8398,5.8808
+Tainan,Level shift,10,10,16.2441,-0.0775,-13.0907,-4.9248
+Tainan,EB shrinkage,10,10,16.0946,-0.0647,-12.8707,-4.6938
+Tainan,Weighted retraining (w = 10),10,10,15.0204,-0.0185,-10.4247,-2.4074
+Tainan,F3 multiplicative correction,10,10,15.0175,0.3005,-8.3975,-1.121
+Tainan,Local mean,10,10,19.9286,-0.4642,-9.8455,-5.3387
+Tainan,Level shift,30,30,13.4237,0.1803,-7.8929,0.5328
+Tainan,EB shrinkage,30,30,13.4261,0.18,-7.8997,0.5257
+Tainan,Weighted retraining (w = 10),30,30,15.006,-0.0291,-9.1818,-1.7898
+Tainan,F3 multiplicative correction,30,30,14.163,0.3747,-6.2847,1.1597
+Tainan,Local mean,30,30,18.3859,-0.2842,-6.2624,-1.5765
+Tainan,Level shift,100,100,13.8155,0.1383,-8.8835,-0.5073
+Tainan,EB shrinkage,100,100,13.8143,0.1384,-8.8808,-0.5044
+Tainan,Weighted retraining (w = 10),100,100,14.5251,0.0077,-9.943,-2.0008
+Tainan,F3 multiplicative correction,100,100,14.1868,0.3726,-6.3535,1.0854
+Tainan,Local mean,100,100,20.5915,-0.5345,-11.0478,-6.6011
+Tainan,Level shift,300,300,12.7063,0.2842,-4.9835,3.5877
+Tainan,EB shrinkage,300,300,12.7071,0.284,-4.9888,3.5821
+Tainan,Weighted retraining (w = 10),300,300,13.2571,0.1647,-8.0496,-1.4019
+Tainan,F3 multiplicative correction,300,300,13.0333,0.4747,-1.8387,5.9588
+Tainan,Local mean,300,300,18.1961,-0.2585,-5.6656,-0.9499
+Zuoying,Oracle level correction,-1,-1,15.8898,0.4857,4.927,32.7538
+Zuoying,Level shift,0,0,18.8583,0.1144,-12.7123,9.6183
+Zuoying,EB shrinkage,0,0,18.8583,0.1144,-12.7123,9.6183
+Zuoying,Weighted retraining (w = 10),0,0,18.8583,0.1144,-12.7123,9.6183
+Zuoying,F3 multiplicative correction,0,0,34.5712,-1.0203,29.1721,55.5655
+Zuoying,Local mean,0,0,24.1494,-0.0013,9.9339,44.1875
+Zuoying,Level shift,10,10,17.8696,0.1867,-10.9015,11.9934
+Zuoying,EB shrinkage,10,10,17.9139,0.1835,-10.9876,11.8805
+Zuoying,Weighted retraining (w = 10),10,10,18.5898,0.1168,-12.0522,9.6094
+Zuoying,F3 multiplicative correction,10,10,21.1226,-0.0229,-10.2084,8.1384
+Zuoying,Local mean,10,10,26.5575,-0.6785,-14.956,11.5424
+Zuoying,Level shift,30,30,16.2678,0.3096,-7.2213,16.8203
+Zuoying,EB shrinkage,30,30,16.2997,0.307,-7.3112,16.7024
+Zuoying,Weighted retraining (w = 10),30,30,16.9167,0.2529,-8.7161,13.14
+Zuoying,F3 multiplicative correction,30,30,20.3312,0.0675,-6.6399,12.4361
+Zuoying,Local mean,30,30,26.0048,-0.5931,-13.4049,13.5767
+Zuoying,Level shift,100,100,15.4184,0.3853,-4.2445,20.7245
+Zuoying,EB shrinkage,100,100,15.4273,0.3844,-4.2866,20.6694
+Zuoying,Weighted retraining (w = 10),100,100,16.1491,0.326,-6.6057,16.7824
+Zuoying,F3 multiplicative correction,100,100,20.0233,0.1323,-1.8271,18.2322
+Zuoying,Local mean,100,100,24.7712,-0.3876,-9.1326,19.1802
+Zuoying,Level shift,300,300,15.9812,0.3336,-6.3629,17.9462
+Zuoying,EB shrinkage,300,300,15.9845,0.3333,-6.3734,17.9323
+Zuoying,Weighted retraining (w = 10),300,300,17.25,0.2698,-8.3814,14.0381
+Zuoying,F3 multiplicative correction,300,300,20.2382,0.0808,-5.9491,13.2681
+Zuoying,Local mean,300,300,25.2281,-0.4661,-10.8731,16.8974
+Keelung,Oracle level correction,-1,-1,22.5605,0.1582,8.508,25.3909
+Keelung,Level shift,0,0,34.8674,-1.1243,-33.4906,-23.1548
+Keelung,EB shrinkage,0,0,34.8674,-1.1243,-33.4906,-23.1548
+Keelung,Weighted retraining (w = 10),0,0,34.8674,-1.1243,-33.4906,-23.1548
+Keelung,F3 multiplicative correction,0,0,26.5942,-0.0348,15.4658,31.1551
+Keelung,Local mean,0,0,28.4821,-0.0134,14.4446,32.2854
+Keelung,Level shift,10,10,19.7546,0.0823,-1.7118,13.578
+Keelung,EB shrinkage,10,10,19.8077,0.0593,-3.158,11.9064
+Keelung,Weighted retraining (w = 10),10,10,20.6722,-0.0574,-14.0874,-0.6706
+Keelung,F3 multiplicative correction,10,10,24.621,-0.1143,-17.9703,-6.8243
+Keelung,Local mean,10,10,23.767,-0.0405,2.6823,18.6895
+Keelung,Level shift,30,30,19.7578,0.0757,-2.1489,13.0728
+Keelung,EB shrinkage,30,30,19.7754,0.0679,-2.6392,12.5061
+Keelung,Weighted retraining (w = 10),30,30,19.1201,0.0927,-11.3936,1.7115
+Keelung,F3 multiplicative correction,30,30,22.8852,0.0317,-12.6977,-0.8352
+Keelung,Local mean,30,30,23.5204,-0.0509,1.7778,17.644
+Keelung,Level shift,100,100,20.6913,0.1439,4.0679,20.2587
+Keelung,EB shrinkage,100,100,20.6415,0.1427,3.8897,20.0527
+Keelung,Weighted retraining (w = 10),100,100,19.1163,0.1181,-8.4917,4.7252
+Keelung,F3 multiplicative correction,100,100,24.2923,0.0977,9.5342,24.4175
+Keelung,Local mean,100,100,24.384,-0.022,4.6433,20.9562
+Keelung,Level shift,300,227,19.7752,0.0679,-2.6356,12.5102
+Keelung,EB shrinkage,300,227,19.7782,0.0669,-2.7003,12.4355
+Keelung,Weighted retraining (w = 10),300,227,17.7536,0.2388,-6.3676,7.6785
+Keelung,F3 multiplicative correction,300,227,24.1402,0.1065,9.0067,23.8183
+Keelung,Local mean,300,227,22.691,-0.2358,-7.8647,6.4984
+Yilan,Oracle level correction,-1,-1,19.4329,0.4773,6.3092,18.3462
+Yilan,Level shift,0,0,20.386,0.472,8.8552,21.3214
+Yilan,EB shrinkage,0,0,20.386,0.472,8.8552,21.3214
+Yilan,Weighted retraining (w = 10),0,0,20.386,0.472,8.8552,21.3214
+Yilan,F3 multiplicative correction,0,0,39.8441,-0.8347,36.2724,43.2253
+Yilan,Local mean,0,0,44.4337,-0.6117,38.9629,62.3857
+Yilan,Level shift,10,10,20.4248,0.1439,-13.8078,-5.1615
+Yilan,EB shrinkage,10,10,19.9727,0.1775,-12.7666,-3.9448
+Yilan,Weighted retraining (w = 10),10,10,18.202,0.2615,-9.1559,-0.5163
+Yilan,F3 multiplicative correction,10,10,27.2127,-0.009,11.1858,16.8587
+Yilan,Local mean,10,10,28.0359,-0.0961,0.9171,17.927
+Yilan,Level shift,30,30,20.981,0.1051,-14.9442,-6.4895
+Yilan,EB shrinkage,30,30,20.7923,0.1182,-14.5682,-6.0501
+Yilan,Weighted retraining (w = 10),30,30,18.3881,0.2697,-9.0082,0.6702
+Yilan,F3 multiplicative correction,30,30,25.8105,0.0028,1.8642,7.0615
+Yilan,Local mean,30,30,27.7841,-0.1824,-3.1639,13.1582
+Yilan,Level shift,100,100,18.9169,0.2656,-9.7197,-0.3845
+Yilan,EB shrinkage,100,100,18.8921,0.268,-9.6307,-0.2804
+Yilan,Weighted retraining (w = 10),100,100,15.7497,0.4885,-5.6353,5.4246
+Yilan,F3 multiplicative correction,100,100,26.009,-0.0869,-4.8072,0.0497
+Yilan,Local mean,100,100,27.869,-0.1361,-1.1339,15.5304
+Yilan,Level shift,300,300,17.9344,0.3934,-3.7855,6.55
+Yilan,EB shrinkage,300,300,17.9335,0.3937,-3.7652,6.5737
+Yilan,Weighted retraining (w = 10),300,300,14.1748,0.6535,-3.547,6.5292
+Yilan,F3 multiplicative correction,300,300,25.7613,-0.038,-1.9209,3.0833
+Yilan,Local mean,300,300,29.3932,-0.0125,7.816,25.9888
+Hualien,Oracle level correction,-1,-1,16.0037,0.4502,1.9283,0.1836
+Hualien,Level shift,0,0,21.749,0.1295,18.1441,16.6867
+Hualien,EB shrinkage,0,0,21.749,0.1295,18.1441,16.6867
+Hualien,Weighted retraining (w = 10),0,0,21.749,0.1295,18.1441,16.6867
+Hualien,F3 multiplicative correction,0,0,50.0631,-5.1277,48.3731,71.175
+Hualien,Local mean,0,0,43.7279,-1.4297,42.6021,45.1276
+Hualien,Level shift,10,10,15.9959,0.4501,1.5949,-0.1556
+Hualien,EB shrinkage,10,10,16.0211,0.45,2.3535,0.6165
+Hualien,Weighted retraining (w = 10),10,10,15.6384,0.5017,6.5825,7.8434
+Hualien,F3 multiplicative correction,10,10,24.8753,-0.4931,-7.1041,7.1721
+Hualien,Local mean,10,10,24.0262,-0.0184,4.4825,6.3329
+Hualien,Level shift,30,30,15.9956,0.45,1.5763,-0.1745
+Hualien,EB shrinkage,30,30,16.0004,0.4502,1.8374,0.0912
+Hualien,Weighted retraining (w = 10),30,30,14.7645,0.5266,3.9592,5.447
+Hualien,F3 multiplicative correction,30,30,24.6561,-0.4915,-5.716,8.7735
+Hualien,Local mean,30,30,24.0235,-0.0316,3.2753,5.1043
+Hualien,Level shift,100,100,15.9929,0.4499,1.4316,-0.3218
+Hualien,EB shrinkage,100,100,15.9944,0.45,1.5115,-0.2405
+Hualien,Weighted retraining (w = 10),100,100,15.2844,0.4943,4.0145,5.5988
+Hualien,F3 multiplicative correction,100,100,24.4036,-0.5043,-3.158,11.7246
+Hualien,Local mean,100,100,24.0212,-0.0289,3.4973,5.3302
+Hualien,Level shift,300,300,16.0392,0.4412,-0.7819,-2.5745
+Hualien,EB shrinkage,300,300,16.0368,0.4414,-0.7516,-2.5437
+Hualien,Weighted retraining (w = 10),300,300,15.8033,0.4599,6.0517,8.0802
+Hualien,F3 multiplicative correction,300,300,24.2992,-0.5256,-1.3549,13.8049
+Hualien,Local mean,300,300,24.0233,-0.0314,3.291,5.1203
+Taitung,Oracle level correction,-1,-1,20.3329,0.1542,5.1829,7.0689
+Taitung,Level shift,0,0,37.5836,-1.0092,35.322,38.9345
+Taitung,EB shrinkage,0,0,37.5836,-1.0092,35.322,38.9345
+Taitung,Weighted retraining (w = 10),0,0,37.5836,-1.0092,35.322,38.9345
+Taitung,F3 multiplicative correction,0,0,47.2365,-2.1723,44.6876,41.9006
+Taitung,Local mean,0,0,57.0355,-2.7007,56.1393,65.0835
+Taitung,Level shift,10,10,30.7927,-1.0572,-25.5714,-25.4471
+Taitung,EB shrinkage,10,10,28.8865,-0.8456,-22.7574,-22.4719
+Taitung,Weighted retraining (w = 10),10,10,17.6116,0.3503,5.0905,7.494
+Taitung,F3 multiplicative correction,10,10,27.8161,-0.7322,-15.5178,-17.1451
+Taitung,Local mean,10,10,24.7009,-0.0488,4.0441,10.0041
+Taitung,Level shift,30,30,20.876,-0.077,-8.2517,-7.1352
+Taitung,EB shrinkage,30,30,20.6968,-0.0538,-7.5591,-6.403
+Taitung,Weighted retraining (w = 10),30,30,17.3841,0.3322,0.981,3.332
+Taitung,F3 multiplicative correction,30,30,24.637,-0.3578,-7.7821,-9.5584
+Taitung,Local mean,30,30,26.1069,-0.2489,-3.7211,1.7941
+Taitung,Level shift,100,100,20.4135,-0.0171,-6.3801,-5.1565
+Taitung,EB shrinkage,100,100,20.3677,-0.0112,-6.179,-4.9439
+Taitung,Weighted retraining (w = 10),100,100,16.9045,0.3402,-0.4913,3.2449
+Taitung,F3 multiplicative correction,100,100,23.7533,-0.1878,-2.0985,-3.9843
+Taitung,Local mean,100,100,25.5,-0.1646,-1.1172,4.5471
+Taitung,Level shift,300,300,19.7521,0.113,-0.4862,1.0751
+Taitung,EB shrinkage,300,300,19.7516,0.1139,-0.4284,1.1362
+Taitung,Weighted retraining (w = 10),300,300,15.584,0.3435,-4.0787,1.5987
+Taitung,F3 multiplicative correction,300,300,24.2088,-0.2871,-5.7592,-7.5745
+Taitung,Local mean,300,300,27.3644,-0.4339,-8.1885,-2.9292
+Pingtung,Oracle level correction,-1,-1,15.6267,0.655,3.3915,14.1256
+Pingtung,Level shift,0,0,39.1388,-0.4106,38.6479,52.7739
+Pingtung,EB shrinkage,0,0,39.1388,-0.4106,38.6479,52.7739
+Pingtung,Weighted retraining (w = 10),0,0,39.1388,-0.4106,38.6479,52.7739
+Pingtung,F3 multiplicative correction,0,0,73.7632,-4.2984,73.4123,111.7896
+Pingtung,Local mean,0,0,72.8484,-3.0648,72.6489,89.2596
+Pingtung,Level shift,10,10,15.4472,0.6302,-1.9787,8.2386
+Pingtung,EB shrinkage,10,10,15.3963,0.6447,-0.072,10.3288
+Pingtung,Weighted retraining (w = 10),10,10,17.2024,0.6465,8.6496,15.0383
+Pingtung,F3 multiplicative correction,10,10,32.5058,-0.3848,-4.6336,16.4717
+Pingtung,Local mean,10,10,31.0886,-0.1925,-2.1315,7.2845
+Pingtung,Level shift,30,30,15.7414,0.6545,4.1157,14.9194
+Pingtung,EB shrinkage,30,30,15.8492,0.6535,4.6734,15.5308
+Pingtung,Weighted retraining (w = 10),30,30,15.9933,0.6621,5.5461,9.5323
+Pingtung,F3 multiplicative correction,30,30,32.1887,-0.3527,-3.0784,18.371
+Pingtung,Local mean,30,30,31.0925,-0.2287,-3.4777,5.8088
+Pingtung,Level shift,100,100,15.4161,0.6357,-1.3428,8.9358
+Pingtung,EB shrinkage,100,100,15.4101,0.6373,-1.1468,9.1506
+Pingtung,Weighted retraining (w = 10),100,100,14.2865,0.6592,-0.2383,2.6554
+Pingtung,F3 multiplicative correction,100,100,32.0412,-0.3385,-2.3123,19.3067
+Pingtung,Local mean,100,100,31.103,-0.1641,-0.9814,8.5452
+Pingtung,Level shift,300,300,15.8822,0.5937,-5.0629,4.8577
+Pingtung,EB shrinkage,300,300,15.867,0.5947,-4.9912,4.9363
+Pingtung,Weighted retraining (w = 10),300,300,14.4495,0.6218,-3.0817,-1.6588
+Pingtung,F3 multiplicative correction,300,300,32.2453,-0.3582,-3.3624,18.0242
+Pingtung,Local mean,300,300,31.1305,-0.1367,0.2291,9.8722
+Songshan,Oracle level correction,-1,-1,30.9733,0.2152,15.4497,26.405
+Songshan,Level shift,0,0,35.943,-0.6728,-25.0044,-17.489
+Songshan,EB shrinkage,0,0,35.943,-0.6728,-25.0044,-17.489
+Songshan,Weighted retraining (w = 10),0,0,35.943,-0.6728,-25.0044,-17.489
+Songshan,F3 multiplicative correction,0,0,58.1278,-2.6067,-52.302,-53.204
+Songshan,Local mean,0,0,64.7837,-3.5659,-62.4048,-59.2081
+Songshan,Level shift,10,10,28.2328,-0.0867,-8.1401,0.8093
+Songshan,EB shrinkage,10,10,28.4255,-0.1073,-8.9302,-0.048
+Songshan,Weighted retraining (w = 10),10,10,28.7852,-0.1406,-9.7884,-0.2855
+Songshan,F3 multiplicative correction,10,10,38.9676,-0.3756,-3.7257,-5.5462
+Songshan,Local mean,10,10,33.3767,-0.4297,-9.4814,-1.7846
+Songshan,Level shift,30,30,27.4541,0.1195,2.1678,11.9937
+Songshan,EB shrinkage,30,30,27.4286,0.1131,1.7297,11.5184
+Songshan,Weighted retraining (w = 10),30,30,25.536,0.3866,-2.8032,8.6625
+Songshan,F3 multiplicative correction,30,30,39.4319,-0.2753,10.5035,8.4139
+Songshan,Local mean,30,30,33.0709,-0.1863,0.1298,8.6439
+Songshan,Level shift,100,100,27.7623,0.1576,5.1435,15.2225
+Songshan,EB shrinkage,100,100,27.7405,0.1559,4.9961,15.0625
+Songshan,Weighted retraining (w = 10),100,100,22.6936,0.549,-0.0871,6.9409
+Songshan,F3 multiplicative correction,100,100,38.9622,-0.2767,6.9959,4.9727
+Songshan,Local mean,100,100,33.5091,-0.1322,3.0518,11.8143
+Songshan,Level shift,300,300,28.95,0.2009,10.3176,20.8364
+Songshan,EB shrinkage,300,300,28.9322,0.2006,10.2598,20.7738
+Songshan,Weighted retraining (w = 10),300,300,20.0206,0.6589,2.1181,7.3337
+Songshan,F3 multiplicative correction,300,300,39.3501,-0.2745,9.9881,7.9083
+Songshan,Local mean,300,300,35.2935,-0.0401,10.0693,19.4285
+Songzhu,Oracle level correction,-1,-1,19.5163,0.4811,7.4323,14.0149
+Songzhu,Level shift,0,0,26.7783,-0.3104,-23.3028,-17.2101
+Songzhu,EB shrinkage,0,0,26.7783,-0.3104,-23.3028,-17.2101
+Songzhu,Weighted retraining (w = 10),0,0,26.7783,-0.3104,-23.3028,-17.2101
+Songzhu,F3 multiplicative correction,0,0,27.1227,-0.2188,9.4812,12.3211
+Songzhu,Local mean,0,0,26.424,-0.1154,-0.3397,1.2485
+Songzhu,Level shift,10,10,19.5658,0.4811,7.5575,14.142
+Songzhu,EB shrinkage,10,10,18.988,0.4794,6.0148,12.5748
+Songzhu,Weighted retraining (w = 10),10,10,18.1844,0.3751,-10.116,-1.9325
+Songzhu,F3 multiplicative correction,10,10,25.3729,-0.182,1.9721,4.6172
+Songzhu,Local mean,10,10,31.3918,-0.0311,17.4919,19.3643
+Songzhu,Level shift,30,30,17.8357,0.4539,1.7347,8.2264
+Songzhu,EB shrinkage,30,30,17.7584,0.4497,1.3031,7.788
+Songzhu,Weighted retraining (w = 10),30,30,17.2917,0.4456,-8.5237,0.3076
+Songzhu,F3 multiplicative correction,30,30,25.346,-0.1826,1.7385,4.3775
+Songzhu,Local mean,30,30,28.3094,-0.0037,9.2829,11.0244
+Songzhu,Level shift,100,100,17.4585,0.4125,-1.6206,4.8177
+Songzhu,EB shrinkage,100,100,17.455,0.4107,-1.7341,4.7024
+Songzhu,Weighted retraining (w = 10),100,100,16.0082,0.5514,-5.8178,3.2337
+Songzhu,F3 multiplicative correction,100,100,25.1585,-0.2054,-1.9068,0.6377
+Songzhu,Local mean,100,100,26.8749,-0.0569,3.1567,4.8007
+Songzhu,Level shift,300,300,17.5002,0.424,-0.8244,5.6266
+Songzhu,EB shrinkage,300,300,17.4974,0.4235,-0.8637,5.5866
+Songzhu,Weighted retraining (w = 10),300,300,15.6275,0.5792,-6.3308,6.1821
+Songzhu,F3 multiplicative correction,300,300,25.1733,-0.194,-0.5499,2.0297
+Songzhu,Local mean,300,300,26.7536,-0.0678,2.3983,4.0301
+Kaohsiung,Oracle level correction,-1,-1,18.7265,0.5739,7.0667,19.2196
+Kaohsiung,Level shift,0,0,21.7524,0.1163,-14.5788,-4.2546
+Kaohsiung,EB shrinkage,0,0,21.7524,0.1163,-14.5788,-4.2546
+Kaohsiung,Weighted retraining (w = 10),0,0,21.7524,0.1163,-14.5788,-4.2546
+Kaohsiung,F3 multiplicative correction,0,0,37.0079,-1.0533,29.9077,44.9914
+Kaohsiung,Local mean,0,0,31.426,-0.0,12.2323,21.7138
+Kaohsiung,Level shift,10,10,20.8461,0.1958,-12.6091,-2.1184
+Kaohsiung,EB shrinkage,10,10,20.8864,0.1922,-12.7023,-2.2196
+Kaohsiung,Weighted retraining (w = 10),10,10,20.85,0.212,-14.2861,-4.3284
+Kaohsiung,F3 multiplicative correction,10,10,28.0676,-0.3423,-15.5539,-5.7489
+Kaohsiung,Local mean,10,10,33.7284,-1.0631,-20.6693,-13.9673
+Kaohsiung,Level shift,30,30,20.6101,0.2169,-12.0509,-1.5131
+Kaohsiung,EB shrinkage,30,30,20.6272,0.2154,-12.0921,-1.5578
+Kaohsiung,Weighted retraining (w = 10),30,30,19.2954,0.317,-11.3104,-1.7469
+Kaohsiung,F3 multiplicative correction,30,30,28.1001,-0.3451,-15.6256,-5.8288
+Kaohsiung,Local mean,30,30,30.9583,-0.37,-7.1398,0.7052
+Kaohsiung,Level shift,100,100,18.836,0.3914,-6.6015,4.3967
+Kaohsiung,EB shrinkage,100,100,18.8455,0.3904,-6.641,4.3539
+Kaohsiung,Weighted retraining (w = 10),100,100,17.3142,0.4579,-9.4858,1.1096
+Kaohsiung,F3 multiplicative correction,100,100,25.3669,-0.1012,-7.4111,3.3395
+Kaohsiung,Local mean,100,100,30.5952,-0.1653,-0.685,7.7053
+Kaohsiung,Level shift,300,300,19.0029,0.3731,-7.2716,3.67
+Kaohsiung,EB shrinkage,300,300,19.0061,0.3728,-7.2836,3.6569
+Kaohsiung,Weighted retraining (w = 10),300,300,17.4576,0.4296,-9.4826,-0.9289
+Kaohsiung,F3 multiplicative correction,300,300,25.386,-0.103,-7.4992,3.2411
+Kaohsiung,Local mean,300,300,30.7797,-0.2933,-5.0054,3.0199
+Gangshan,Oracle level correction,-1,-1,16.0594,0.704,5.8118,13.2862
+Gangshan,Level shift,0,0,18.2356,0.6648,12.4791,21.2173
+Gangshan,EB shrinkage,0,0,18.2356,0.6648,12.4791,21.2173
+Gangshan,Weighted retraining (w = 10),0,0,18.2356,0.6648,12.4791,21.2173
+Gangshan,F3 multiplicative correction,0,0,47.915,-1.3243,46.7427,48.1112
+Gangshan,Local mean,0,0,44.1999,-0.6063,39.6251,66.0941
+Gangshan,Level shift,10,10,19.3578,0.4479,-11.2401,-6.9983
+Gangshan,EB shrinkage,10,10,18.7561,0.4799,-10.1402,-5.6899
+Gangshan,Weighted retraining (w = 10),10,10,17.2314,0.5524,-4.5256,2.3151
+Gangshan,F3 multiplicative correction,10,10,22.6455,0.4216,6.4675,7.4603
+Gangshan,Local mean,10,10,31.4072,-0.4001,-7.9281,9.5261
+Gangshan,Level shift,30,30,17.8322,0.5288,-8.2906,-3.4898
+Gangshan,EB shrinkage,30,30,17.6768,0.537,-7.9594,-3.0957
+Gangshan,Weighted retraining (w = 10),30,30,17.1821,0.5371,-5.5822,0.4766
+Gangshan,F3 multiplicative correction,30,30,24.0956,0.3498,14.2037,15.2687
+Gangshan,Local mean,30,30,31.1944,-0.2592,-3.7694,14.4733
+Gangshan,Level shift,100,100,18.2375,0.5074,-9.1296,-4.4878
+Gangshan,EB shrinkage,100,100,18.1857,0.5101,-9.0251,-4.3634
+Gangshan,Weighted retraining (w = 10),100,100,16.2184,0.6038,-5.7763,-1.4077
+Gangshan,F3 multiplicative correction,100,100,22.7053,0.4188,7.625,8.6287
+Gangshan,Local mean,100,100,31.1411,-0.1994,-1.6602,16.9823
+Gangshan,Level shift,300,300,19.1527,0.459,-10.8688,-6.5566
+Gangshan,EB shrinkage,300,300,19.1319,0.4601,-10.831,-6.5117
+Gangshan,Weighted retraining (w = 10),300,300,17.0547,0.5288,-8.0054,-2.5887
+Gangshan,F3 multiplicative correction,300,300,25.4059,0.1953,-8.8055,-7.9551
+Gangshan,Local mean,300,300,32.577,-0.7449,-15.6966,0.285
+Yingge,Oracle level correction,-1,-1,11.6644,0.4262,2.5966,8.2349
+Yingge,Level shift,0,0,24.1064,-0.7185,23.3967,31.3279
+Yingge,EB shrinkage,0,0,24.1064,-0.7185,23.3967,31.3279
+Yingge,Weighted retraining (w = 10),0,0,24.1064,-0.7185,23.3967,31.3279
+Yingge,F3 multiplicative correction,0,0,20.4705,-0.6748,16.0533,18.7585
+Yingge,Local mean,0,0,17.4725,-0.0601,-0.0633,10.9536
+Yingge,Level shift,10,10,11.6249,0.4177,0.8037,6.2443
+Yingge,EB shrinkage,10,10,11.6176,0.4249,1.8921,7.4527
+Yingge,Weighted retraining (w = 10),10,10,11.9107,0.4286,5.7503,13.9622
+Yingge,F3 multiplicative correction,10,10,16.15,-0.0536,-0.227,2.0987
+Yingge,Local mean,10,10,18.582,-0.2089,13.5891,26.1111
+Yingge,Level shift,30,30,11.8838,0.3854,-1.3294,3.876
+Yingge,EB shrinkage,30,30,11.8076,0.3935,-0.9192,4.3315
+Yingge,Weighted retraining (w = 10),30,30,10.9446,0.4423,-0.203,3.6975
+Yingge,F3 multiplicative correction,30,30,17.9124,-0.2437,-7.1458,-4.9814
+Yingge,Local mean,30,30,17.1653,-0.009,2.8543,14.1929
+Yingge,Level shift,100,100,11.8889,0.3849,-1.3548,3.8479
+Yingge,EB shrinkage,100,100,11.8644,0.3875,-1.2301,3.9863
+Yingge,Weighted retraining (w = 10),100,100,11.7855,0.3576,-2.8443,1.475
+Yingge,F3 multiplicative correction,100,100,16.5942,-0.0916,-2.7559,-0.4891
+Yingge,Local mean,100,100,17.1105,-0.0012,4.0179,15.4847
+Yingge,Level shift,300,300,12.6217,0.3113,-3.9926,0.9192
+Yingge,EB shrinkage,300,300,12.6051,0.3129,-3.9465,0.9704
+Yingge,Weighted retraining (w = 10),300,300,12.3872,0.2944,-5.3414,-2.8126
+Yingge,F3 multiplicative correction,300,300,16.8466,-0.1177,-3.7918,-1.5492
+Yingge,Local mean,300,300,17.6681,-0.0988,-1.4076,9.4612
+Taoyuan,Oracle level correction,-1,-1,19.8747,0.4894,8.0353,10.4251
+Taoyuan,Level shift,0,0,23.5691,0.0326,-17.1929,-15.2894
+Taoyuan,EB shrinkage,0,0,23.5691,0.0326,-17.1929,-15.2894
+Taoyuan,Weighted retraining (w = 10),0,0,23.5691,0.0326,-17.1929,-15.2894
+Taoyuan,F3 multiplicative correction,0,0,22.3994,0.21,6.1188,0.6535
+Taoyuan,Local mean,0,0,29.5414,-0.0316,6.4829,8.5356
+Taoyuan,Level shift,10,10,18.6101,0.4032,-2.9235,-0.745
+Taoyuan,EB shrinkage,10,10,18.6822,0.3919,-3.619,-1.4538
+Taoyuan,Weighted retraining (w = 10),10,10,21.7396,0.2088,-15.6942,-13.7391
+Taoyuan,F3 multiplicative correction,10,10,28.4155,-0.2153,-19.4729,-23.6201
+Taoyuan,Local mean,10,10,32.065,-0.0031,15.1898,17.4103
+Taoyuan,Level shift,30,30,20.2771,0.2494,-10.2508,-8.2135
+Taoyuan,EB shrinkage,30,30,20.3196,0.2463,-10.3673,-8.3323
+Taoyuan,Weighted retraining (w = 10),30,30,20.9899,0.2082,-14.3047,-12.1846
+Taoyuan,F3 multiplicative correction,30,30,26.1376,-0.062,-15.1699,-19.5387
+Taoyuan,Local mean,30,30,28.542,-0.2152,-4.1954,-2.3487
+Taoyuan,Level shift,100,100,18.5124,0.4271,-1.2808,0.9294
+Taoyuan,EB shrinkage,100,100,18.5148,0.426,-1.3619,0.8468
+Taoyuan,Weighted retraining (w = 10),100,100,17.6519,0.4242,-7.4257,-4.7084
+Taoyuan,F3 multiplicative correction,100,100,22.2109,0.1954,-2.7138,-7.7242
+Taoyuan,Local mean,100,100,28.8109,-0.0885,2.012,3.9784
+Taoyuan,Level shift,300,300,18.5739,0.4585,1.4789,3.7423
+Taoyuan,EB shrinkage,300,300,18.5715,0.4582,1.447,3.7098
+Taoyuan,Weighted retraining (w = 10),300,300,15.816,0.5503,-4.4749,-1.6732
+Taoyuan,F3 multiplicative correction,300,300,22.0135,0.2102,-0.8229,-5.9306
+Taoyuan,Local mean,300,300,29.6358,-0.0276,6.9233,8.9844
+Changhua,Oracle level correction,-1,-1,24.98,0.4419,8.2844,20.8257
+Changhua,Level shift,0,0,70.4147,-0.6277,68.7824,89.5271
+Changhua,EB shrinkage,0,0,70.4147,-0.6277,68.7824,89.5271
+Changhua,Weighted retraining (w = 10),0,0,70.4147,-0.6277,68.7824,89.5271
+Changhua,F3 multiplicative correction,0,0,70.7819,-0.8717,67.5077,98.8561
+Changhua,Local mean,0,0,107.2582,-2.1097,105.4513,133.3103
+Changhua,Level shift,10,10,25.7898,0.4393,11.2229,24.1626
+Changhua,EB shrinkage,10,10,26.6886,0.4325,13.9344,27.2418
+Changhua,Weighted retraining (w = 10),10,10,35.8708,0.3216,30.1049,44.0462
+Changhua,F3 multiplicative correction,10,10,30.6265,0.2503,12.336,33.3592
+Changhua,Local mean,10,10,35.8615,-0.0644,5.6429,19.968
+Changhua,Level shift,30,30,25.4998,0.4408,10.2171,23.0204
+Changhua,EB shrinkage,30,30,25.773,0.4394,11.1665,24.0986
+Changhua,Weighted retraining (w = 10),30,30,29.6173,0.3717,20.016,33.9592
+Changhua,F3 multiplicative correction,30,30,31.5125,0.248,14.3296,35.7259
+Changhua,Local mean,30,30,35.1755,-0.1225,0.0059,13.5666
+Changhua,Level shift,100,100,24.0054,0.4128,-1.6914,9.4971
+Changhua,EB shrinkage,100,100,24.0002,0.4148,-1.3447,9.8908
+Changhua,Weighted retraining (w = 10),100,100,23.0902,0.3792,7.9645,19.6122
+Changhua,F3 multiplicative correction,100,100,26.7459,0.2002,-0.1227,18.5689
+Changhua,Local mean,100,100,35.2863,-0.1104,1.0496,14.7519
+Changhua,Level shift,300,300,24.0263,0.4072,-2.6071,8.4572
+Changhua,EB shrinkage,300,300,24.0222,0.4079,-2.4897,8.5906
+Changhua,Weighted retraining (w = 10),300,300,21.5581,0.3016,6.0474,18.6915
+Changhua,F3 multiplicative correction,300,300,27.049,0.2154,1.8233,20.8791
+Changhua,Local mean,300,300,35.2405,-0.1153,0.6179,14.2616
+Yunlin,Oracle level correction,-1,-1,18.6037,0.3775,2.2672,13.7196
+Yunlin,Level shift,0,0,39.6778,-1.1672,39.2513,51.6982
+Yunlin,EB shrinkage,0,0,39.6778,-1.1672,39.2513,51.6982
+Yunlin,Weighted retraining (w = 10),0,0,39.6778,-1.1672,39.2513,51.6982
+Yunlin,F3 multiplicative correction,0,0,57.7185,-4.9503,56.856,67.0115
+Yunlin,Local mean,0,0,63.1481,-3.3015,62.8301,67.2087
+Yunlin,Level shift,10,10,20.6782,0.215,-9.7298,1.4
+Yunlin,EB shrinkage,10,10,20.0023,0.2712,-7.4342,3.7573
+Yunlin,Weighted retraining (w = 10),10,10,16.2318,0.4739,5.7331,12.787
+Yunlin,F3 multiplicative correction,10,10,27.5763,-0.4763,-8.0251,-2.0702
+Yunlin,Local mean,10,10,25.0476,-0.2608,-6.435,-3.919
+Yunlin,Level shift,30,30,24.0286,-0.0404,-16.9683,-6.0331
+Yunlin,EB shrinkage,30,30,23.4786,-0.0019,-16.0617,-5.1021
+Yunlin,Weighted retraining (w = 10),30,30,17.3899,0.2627,-6.1409,0.9431
+Yunlin,F3 multiplicative correction,30,30,27.9206,-0.5038,-9.4428,-3.5797
+Yunlin,Local mean,30,30,25.4235,-0.4444,-11.0751,-8.6838
+Yunlin,Level shift,100,100,26.2747,-0.2027,-20.3987,-9.5558
+Yunlin,EB shrinkage,100,100,26.079,-0.1878,-20.1068,-9.256
+Yunlin,Weighted retraining (w = 10),100,100,20.087,0.0344,-14.012,-4.4677
+Yunlin,F3 multiplicative correction,100,100,30.3263,-0.7595,-17.4478,-12.103
+Yunlin,Local mean,100,100,26.7964,-0.7366,-16.7771,-14.5392
+Yunlin,Level shift,300,300,21.9834,0.1089,-13.1555,-2.1178
+Yunlin,EB shrinkage,300,300,21.9445,0.1119,-13.0698,-2.0298
+Yunlin,Weighted retraining (w = 10),300,300,19.1927,0.1136,-13.6027,-5.403
+Yunlin,F3 multiplicative correction,300,300,31.2698,-0.8833,-20.1276,-14.9563
+Yunlin,Local mean,300,300,27.6368,-0.8901,-19.3121,-17.1424
+Chiayi,Oracle level correction,-1,-1,24.8326,0.1218,6.6347,22.4389
+Chiayi,Level shift,0,0,26.8607,0.0178,16.1816,33.1609
+Chiayi,EB shrinkage,0,0,26.8607,0.0178,16.1816,33.1609
+Chiayi,Weighted retraining (w = 10),0,0,26.8607,0.0178,16.1816,33.1609
+Chiayi,F3 multiplicative correction,0,0,42.5741,-1.621,30.8816,66.1409
+Chiayi,Local mean,0,0,38.4394,-0.6502,33.0178,49.3899
+Chiayi,Level shift,10,10,24.1346,0.0208,-2.776,11.87
+Chiayi,EB shrinkage,10,10,24.1542,0.0389,-1.8931,12.8614
+Chiayi,Weighted retraining (w = 10),10,10,21.9114,-0.0725,-6.5547,12.5357
+Chiayi,F3 multiplicative correction,10,10,28.7465,-0.682,1.1346,28.3801
+Chiayi,Local mean,10,10,25.0934,-0.5624,-13.063,-2.3626
+Chiayi,Level shift,30,30,24.202,-0.2208,-10.6963,2.9748
+Chiayi,EB shrinkage,30,30,24.1816,-0.204,-10.2657,3.4583
+Chiayi,Weighted retraining (w = 10),30,30,21.3156,-0.1976,-11.5807,5.3083
+Chiayi,F3 multiplicative correction,30,30,27.0272,-0.9165,-10.9837,12.9972
+Chiayi,Local mean,30,30,26.5998,-0.7657,-16.7681,-6.5238
+Chiayi,Level shift,100,100,24.1383,-0.1359,-8.3977,5.5563
+Chiayi,EB shrinkage,100,100,24.1371,-0.1319,-8.2783,5.6904
+Chiayi,Weighted retraining (w = 10),100,100,21.0151,-0.0574,-9.4245,9.2794
+Chiayi,F3 multiplicative correction,100,100,27.4052,-0.7746,-5.8963,19.4551
+Chiayi,Local mean,100,100,23.8232,-0.181,-3.4565,8.4263
+Chiayi,Level shift,300,300,24.1276,-0.1019,-7.3703,6.7102
+Chiayi,EB shrinkage,300,300,24.1272,-0.1007,-7.332,6.7532
+Chiayi,Weighted retraining (w = 10),300,300,21.1845,-0.1126,-11.9121,7.3722
+Chiayi,F3 multiplicative correction,300,300,27.3077,-0.7964,-6.8519,18.242
+Chiayi,Local mean,300,300,24.0424,-0.1328,-1.6494,10.4557
+Fu Jen University,Oracle level correction,-1,-1,20.7024,0.3173,7.8597,7.5459
+Fu Jen University,Level shift,0,0,48.0912,-3.3932,-45.7798,-43.3262
+Fu Jen University,EB shrinkage,0,0,48.0912,-3.3932,-45.7798,-43.3262
+Fu Jen University,Weighted retraining (w = 10),0,0,48.0912,-3.3932,-45.7798,-43.3262
+Fu Jen University,F3 multiplicative correction,0,0,34.6222,-1.5413,-25.0956,-37.7105
+Fu Jen University,Local mean,0,0,39.4254,-2.4484,-33.7992,-37.2147
+Fu Jen University,Level shift,10,10,22.4327,0.259,14.5827,13.9221
+Fu Jen University,EB shrinkage,10,10,21.5191,0.2986,11.6652,11.1551
+Fu Jen University,Weighted retraining (w = 10),10,10,20.4144,0.0901,-9.5852,2.8825
+Fu Jen University,F3 multiplicative correction,10,10,34.0986,-1.7308,24.1111,3.2091
+Fu Jen University,Local mean,10,10,30.0672,-0.2435,23.5129,17.1405
+Fu Jen University,Level shift,30,30,21.1478,0.3105,10.1634,9.7308
+Fu Jen University,EB shrinkage,30,30,20.9472,0.3149,9.2321,8.8475
+Fu Jen University,Weighted retraining (w = 10),30,30,19.4493,0.2174,-6.8981,4.0072
+Fu Jen University,F3 multiplicative correction,30,30,29.8978,-1.0729,13.7627,-5.3965
+Fu Jen University,Local mean,30,30,27.4302,-0.0793,17.6161,11.548
+Fu Jen University,Level shift,100,100,20.3728,0.3064,4.9498,4.7861
+Fu Jen University,EB shrinkage,100,100,20.3564,0.3044,4.6934,4.543
+Fu Jen University,Weighted retraining (w = 10),100,100,18.7875,0.2754,-5.2802,5.1376
+Fu Jen University,F3 multiplicative correction,100,100,27.7432,-0.7411,3.2112,-14.1709
+Fu Jen University,Local mean,100,100,25.9121,-0.013,12.9464,7.1191
+Fu Jen University,Level shift,300,300,20.4812,0.2086,-1.323,-1.163
+Fu Jen University,EB shrinkage,300,300,20.4892,0.2068,-1.3982,-1.2343
+Fu Jen University,Weighted retraining (w = 10),300,300,17.8084,0.4042,-1.4321,8.6464
+Fu Jen University,F3 multiplicative correction,300,300,27.5971,-0.7087,0.125,-16.7374
+Fu Jen University,Local mean,300,300,24.5909,-0.0609,2.8995,-2.4094
+Daan Forest Park,Oracle level correction,-1,-1,29.3956,0.191,14.027,14.042
+Daan Forest Park,Level shift,0,0,51.4825,-2.1875,-47.5634,-49.73
+Daan Forest Park,EB shrinkage,0,0,51.4825,-2.1875,-47.5634,-49.73
+Daan Forest Park,Weighted retraining (w = 10),0,0,51.4825,-2.1875,-47.5634,-49.73
+Daan Forest Park,F3 multiplicative correction,0,0,62.3642,-3.4879,-60.549,-61.5677
+Daan Forest Park,Local mean,0,0,70.6403,-4.5808,-69.8731,-68.806
+Daan Forest Park,Level shift,10,10,27.2442,0.1411,5.1079,4.8069
+Daan Forest Park,EB shrinkage,10,10,26.9857,0.0907,1.377,0.9439
+Daan Forest Park,Weighted retraining (w = 10),10,10,25.5239,0.2568,-4.578,-13.5274
+Daan Forest Park,F3 multiplicative correction,10,10,34.1627,-0.1371,7.572,4.7945
+Daan Forest Park,Local mean,10,10,30.066,-0.0805,4.267,7.9602
+Daan Forest Park,Level shift,30,30,27.8887,0.1745,8.9026,8.7361
+Daan Forest Park,EB shrinkage,30,30,27.6006,0.1643,7.5033,7.2872
+Daan Forest Park,Weighted retraining (w = 10),30,30,24.3874,0.3829,3.8653,-7.9617
+Daan Forest Park,F3 multiplicative correction,30,30,33.6036,-0.1474,4.8068,2.1007
+Daan Forest Park,Local mean,30,30,31.1206,-0.0276,8.962,12.8215
+Daan Forest Park,Level shift,100,100,28.0634,0.1789,9.6437,9.5034
+Daan Forest Park,EB shrinkage,100,100,27.9598,0.1765,9.2109,9.0553
+Daan Forest Park,Weighted retraining (w = 10),100,100,24.0839,0.3863,2.3965,-13.2235
+Daan Forest Park,F3 multiplicative correction,100,100,33.9248,-0.1399,6.4663,3.7173
+Daan Forest Park,Local mean,100,100,31.4897,-0.018,10.2368,14.1414
+Daan Forest Park,Level shift,300,300,28.117,0.1801,9.862,9.7294
+Daan Forest Park,EB shrinkage,300,300,28.0811,0.1793,9.7165,9.5787
+Daan Forest Park,Weighted retraining (w = 10),300,300,21.2261,0.5449,0.9687,-12.7872
+Daan Forest Park,F3 multiplicative correction,300,300,33.606,-0.1474,4.8195,2.1131
+Daan Forest Park,Local mean,300,300,31.9007,-0.0103,11.5397,15.4905
+Wenxin Forest Park,Oracle level correction,-1,-1,20.0251,0.3196,7.8971,30.0498
+Wenxin Forest Park,Level shift,0,0,29.0614,-0.3245,-24.8489,-8.5696
+Wenxin Forest Park,EB shrinkage,0,0,29.0614,-0.3245,-24.8489,-8.5696
+Wenxin Forest Park,Weighted retraining (w = 10),0,0,29.0614,-0.3245,-24.8489,-8.5696
+Wenxin Forest Park,F3 multiplicative correction,0,0,24.5342,0.0821,0.4445,23.3211
+Wenxin Forest Park,Local mean,0,0,25.4234,-0.1044,-1.5176,16.1463
+Wenxin Forest Park,Level shift,10,10,18.2642,0.2789,-0.3326,20.3441
+Wenxin Forest Park,EB shrinkage,10,10,18.2319,0.2666,-1.4925,18.976
+Wenxin Forest Park,Weighted retraining (w = 10),10,10,20.0817,0.1118,-10.5803,9.7589
+Wenxin Forest Park,F3 multiplicative correction,10,10,26.0257,0.0547,7.9059,32.4819
+Wenxin Forest Park,Local mean,10,10,25.4875,-0.0861,-0.3018,17.5801
+Wenxin Forest Park,Level shift,30,30,18.2379,0.2607,-2.0032,18.3737
+Wenxin Forest Park,EB shrinkage,30,30,18.2499,0.2562,-2.3753,17.9349
+Wenxin Forest Park,Weighted retraining (w = 10),30,30,17.7497,0.2738,-5.4374,15.7659
+Wenxin Forest Park,F3 multiplicative correction,30,30,25.1652,0.0776,4.4358,28.2215
+Wenxin Forest Park,Local mean,30,30,25.5254,-0.0791,0.1928,18.1634
+Wenxin Forest Park,Level shift,100,100,18.4451,0.2265,-4.5528,15.3668
+Wenxin Forest Park,EB shrinkage,100,100,18.4594,0.225,-4.6531,15.2485
+Wenxin Forest Park,Weighted retraining (w = 10),100,100,16.3186,0.3577,-5.0964,16.9139
+Wenxin Forest Park,F3 multiplicative correction,100,100,24.3071,0.0682,-2.859,19.2652
+Wenxin Forest Park,Local mean,100,100,25.405,-0.1155,-2.1967,15.3454
+Wenxin Forest Park,Level shift,300,300,18.3085,0.2437,-3.3445,16.7919
+Wenxin Forest Park,EB shrinkage,300,300,18.3115,0.2432,-3.38,16.75
+Wenxin Forest Park,Weighted retraining (w = 10),300,300,15.64,0.42,-4.1183,19.7774
+Wenxin Forest Park,F3 multiplicative correction,300,300,24.484,0.0811,-0.0325,22.7355
+Wenxin Forest Park,Local mean,300,300,25.4126,-0.1099,-1.8572,15.7457
+Central Park,Oracle level correction,-1,-1,21.462,0.2926,10.4524,23.0362
+Central Park,Level shift,0,0,21.0656,0.2241,-5.275,5.1879
+Central Park,EB shrinkage,0,0,21.0656,0.2241,-5.275,5.1879
+Central Park,Weighted retraining (w = 10),0,0,21.0656,0.2241,-5.275,5.1879
+Central Park,F3 multiplicative correction,0,0,44.0511,-0.5582,29.2096,19.9865
+Central Park,Local mean,0,0,36.1778,-0.0298,25.8898,42.8657
+Central Park,Level shift,10,10,21.3997,0.213,-6.4975,3.8006
+Central Park,EB shrinkage,10,10,21.3835,0.2135,-6.4417,3.8639
+Central Park,Weighted retraining (w = 10),10,10,22.5872,0.162,-6.826,2.0227
+Central Park,F3 multiplicative correction,10,10,35.3559,-0.2692,-14.5476,-20.6472
+Central Park,Local mean,10,10,29.6598,-0.0616,0.6248,14.1938
+Central Park,Level shift,30,30,20.4166,0.25,-1.9432,8.9691
+Central Park,EB shrinkage,30,30,20.4235,0.2497,-1.9954,8.9098
+Central Park,Weighted retraining (w = 10),30,30,20.0521,0.22,-4.4455,5.6737
+Central Park,F3 multiplicative correction,30,30,34.3599,-0.2402,-10.8698,-17.2319
+Central Park,Local mean,30,30,30.0441,-0.0202,6.9841,21.4106
+Central Park,Level shift,100,100,20.2189,0.2614,-0.1638,10.9884
+Central Park,EB shrinkage,100,100,20.2209,0.2612,-0.1881,10.9608
+Central Park,Weighted retraining (w = 10),100,100,19.616,0.2323,-2.3596,6.6553
+Central Park,F3 multiplicative correction,100,100,34.1788,-0.2351,-10.0637,-16.4834
+Central Park,Local mean,100,100,30.0111,-0.0217,6.6805,21.0661
+Central Park,Level shift,300,300,20.2524,0.2592,-0.5298,10.5731
+Central Park,EB shrinkage,300,300,20.2532,0.2591,-0.5373,10.5645
+Central Park,Weighted retraining (w = 10),300,300,20.2723,0.2117,-1.6461,6.0861
+Central Park,F3 multiplicative correction,300,300,35.4833,-0.273,-14.9554,-21.0259
+Central Park,Local mean,300,300,30.2374,-0.0135,8.5532,23.1913

@@ -1,12 +1,12 @@
 # CITIES — DMV paper V3.1: code, figures and tables
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173848.svg)](https://doi.org/10.5281/zenodo.25173848)
+**Anonymous repository:** https://anonymous.4open.science
 
 **Author:** Shih-Che Peng (corresponding author)
 Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan
 Email: d11406004@o365.ttu.edu.tw
 
-**Cite as:** Peng, S.-C. (2026). *CITIES: code, data, figures and tables for the DMV paper (V3.1)* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25173848
+**Cite as:** Peng, S.-C. (2026). *CITIES: code, data, figures and tables for the DMV paper (V3.1)* (v1.0.1). https://anonymous.4open.science
 
 ```
 data/                 input CSVs (+ data/geo: Natural Earth countries for the Taiwan coastline)

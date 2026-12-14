@@ -1,0 +1,9 @@
+{
+  "title": "CITIES: code, data, figures and tables for the DMV paper (V3.1)",
+  "upload_type": "software",
+  "description": "Code, input data, figures and tables reproducing the DMV paper (V3.1): Taiwan housing-price transfer-failure diagnostics, few-shot calibration, spatial equity and deployment decisions, with a California housing comparison. Run python code/run_all.py to regenerate all outputs.",
+  "creators": [{"name": "Davidpeng1038"}],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["housing prices", "transfer learning", "spatial equity", "Taiwan", "California", "model calibration"]
+}

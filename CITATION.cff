@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CITIES: code, data, figures and tables for the DMV paper (V3.1)"
+authors:
+  - name: "Davidpeng1038"
+license: MIT
+repository-code: "https://github.com/Davidpeng1038/CITIES"
+version: "v1.0.0"
+date-released: "2026-12-14"

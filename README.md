@@ -2,6 +2,8 @@
 
 **DOI:** https://doi.org/10.5281/zenodo.25173848
 
+**Zenodo record (v1.0.1):** https://zenodo.org/records/25173849
+
 **Anonymous repository:** https://anonymous.4open.science/r/CITIES-DMV
 
 **Author:** Shih-Che Peng (corresponding author)

@@ -2,8 +2,12 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "CITIES: code, data, figures and tables for the DMV paper (V3.1)"
 authors:
-  - name: "Davidpeng1038"
+  - family-names: "Peng"
+    given-names: "Shih-Che"
+    affiliation: "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan"
+    email: "d11406004@o365.ttu.edu.tw"
 license: MIT
 repository-code: "https://github.com/Davidpeng1038/CITIES"
 version: "v1.0.0"
+doi: "10.5281/zenodo.25173848"
 date-released: "2026-12-14"
